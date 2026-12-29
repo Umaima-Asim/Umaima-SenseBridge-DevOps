@@ -1,0 +1,40 @@
+# Python environments
+.venv/
+.venv312/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE / AI tools
+.kilo/
+
+# Logs
+*.log
+logs/
+
+# Temporary test files
+_detect_probe.py
+_test*.py
+_test_detection.py
+check_sig.py
+verify_imports.py
+verify_ocr.py
+
+# Temporary outputs
+commit_output.txt
+pip_out.txt
+ocr_test.txt
+verify_ocr_output.txt
+
+# Large dataset
+dataset/asl_alphabet_train/
+
+# Backup model
+models/sign_model_k1_backup.joblib
+
+# YOLO weights
+yolov8n.pt
+models/sign_model_k1_backup.joblib
+# Backup files
+*backup*.py

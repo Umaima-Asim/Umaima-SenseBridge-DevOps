@@ -1,0 +1,5 @@
+ocr_01.png: Hello world.
+ocr_02.png: The quick brown fox jumps over the lazy dog.
+ocr_03.png: SenseBridge AI reads printed text for blind users.
+ocr_04.png: Take one tablet twice daily after meals.
+ocr_05.png: Meeting at Room 101, Building B, at 2:30 pm.
