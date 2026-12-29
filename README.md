@@ -56,3 +56,5 @@ SenseBridge_AI/
 - AI models are not implemented yet. All mode pages currently show
   placeholder content.
 - No datasets or large model files are included.
+## DevOps Project
+This project is prepared for Docker, Docker Compose, GitHub Actions, and cloud deployment.
