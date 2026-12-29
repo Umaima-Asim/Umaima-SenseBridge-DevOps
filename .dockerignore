@@ -1,0 +1,7 @@
+.git
+.venv
+.venv312
+__pycache__
+*.pyc
+.kilo
+dataset/asl_alphabet_train
